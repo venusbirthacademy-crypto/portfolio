@@ -1,0 +1,60 @@
+{
+  "eyebrow": "Hizmetler",
+  "title": "SEO, GEO ve E-E-A-T odaklı içerik hizmetleri",
+  "intro": "Tüm içerikler İngilizce hazırlanır; uluslararası hastaları hedefleyen klinikler ve sağlık turizmi kuruluşları için tasarlanmıştır.",
+  "items": [
+    {
+      "title": "Tıbbi SEO Makaleleri",
+      "text": "Google için optimize edilmiş, uzun soluklu SEO blog makaleleri ve pillar içerikler.",
+      "points": []
+    },
+    {
+      "title": "Tıbbi Blog Yazımı",
+      "text": "Hasta dostu bir dille yazılmış, eğitici sağlık makaleleri.",
+      "points": []
+    },
+    {
+      "title": "Dönüşüm Odaklı Sayfalar",
+      "text": "Arama motorları ve hasta okunabilirliği için birlikte kurgulanan sayfa metinleri.",
+      "points": ["Landing page'ler", "Hizmet sayfaları", "Web sitesi metinleri", "Hasta eğitim materyalleri"]
+    },
+    {
+      "title": "Araştırma Temelli İçerik ve E-E-A-T",
+      "text": "Güvenilir tıbbi literatürle desteklenen içerik; her makale hakemli kaynaklarla doğrulanır ve YMYL / E-E-A-T standartlarına göre kurgulanır.",
+      "points": []
+    },
+    {
+      "title": "SEO ve Anahtar Kelime Stratejisi",
+      "text": "Semrush destekli arama niyeti analizi, rakip araştırması ve uzun kuyruklu anahtar kelime hedefleme.",
+      "points": ["SEO denetimleri", "İç bağlantı mimarisi", "Görsel içerik briefleri"]
+    },
+    {
+      "title": "AI Aramaya Uyumlu İçerik Yapısı (GEO)",
+      "text": "Teknik SEO ve AI arama eğitimlerimle desteklenen içerik kurgusu: net kısa cevap bölümleri, özet tablolar ve okunaklı başlık hiyerarşisi.",
+      "points": []
+    }
+  ],
+  "topicsTitle": "Çalıştığım konular",
+  "topics": [
+    "Saç ekimi",
+    "FUE",
+    "DHI",
+    "Sakal ekimi",
+    "PRP",
+    "Saç dökülmesi",
+    "Plastik cerrahi",
+    "Kadın sağlığı",
+    "Gebelik",
+    "Tüp bebek (IVF)",
+    "Sağlık turizmi",
+    "Doğum sonu iyileşme",
+    "Yenidoğan bakımı"
+  ],
+  "processTitle": "Nasıl çalışıyoruz?",
+  "process": [
+    { "title": "Brif", "text": "Hizmetlerinizi, hedef hastalarınızı ve hedeflerinizi birlikte konuşuruz." },
+    { "title": "Anahtar kelime ve içerik planı", "text": "Arama niyetini ve rakipleri araştırır, net bir içerik taslağı paylaşırım." },
+    { "title": "Taslak", "text": "Güvenilir tıbbi kaynaklarla desteklenen, kanıta dayalı ve hasta dostu içeriği yazarım." },
+    { "title": "Revizyon", "text": "Taslağı siz incelersiniz; markanıza ve ihtiyaçlarınıza uygun revizyonları yaparım. Tipik teslim süresi makale başına 3–5 iş günüdür." }
+  ]
+}

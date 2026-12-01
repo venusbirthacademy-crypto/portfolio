@@ -1,0 +1,80 @@
+{
+  "eyebrow": "Services",
+  "title": "SEO, GEO and E-E-A-T content services",
+  "intro": "All content is written in English for clinics and medical tourism businesses that want to reach international patients.",
+  "items": [
+    {
+      "title": "Medical SEO Articles",
+      "text": "Long-form SEO blog articles and pillar content optimized for Google.",
+      "points": []
+    },
+    {
+      "title": "Medical Blog Writing",
+      "text": "Educational articles written in patient-friendly language.",
+      "points": []
+    },
+    {
+      "title": "Conversion-Focused Landing Pages",
+      "text": "Page copy built to work for both search engines and patient readability.",
+      "points": [
+        "Service pages",
+        "Website copy",
+        "Patient education materials"
+      ]
+    },
+    {
+      "title": "Research-Based Content & E-E-A-T",
+      "text": "Evidence-based healthcare writing supported by reliable medical literature. Every article is verified against peer-reviewed sources and aligned with YMYL and E-E-A-T standards.",
+      "points": []
+    },
+    {
+      "title": "SEO & Keyword Strategy",
+      "text": "Semrush-backed search intent analysis, competitor research, and long-tail keyword targeting.",
+      "points": [
+        "SEO audits",
+        "Internal linking architecture",
+        "Visual content briefs"
+      ]
+    },
+    {
+      "title": "AI-Search-Ready Structure (GEO)",
+      "text": "Content structured with technical SEO and AI search training in mind: clear short-answer sections, summary tables and a readable heading hierarchy.",
+      "points": []
+    }
+  ],
+  "topicsTitle": "Content topics",
+  "topics": [
+    "Hair transplant",
+    "FUE",
+    "DHI",
+    "Beard transplant",
+    "PRP",
+    "Hair loss",
+    "Plastic surgery",
+    "Women's health",
+    "Pregnancy",
+    "IVF",
+    "Medical tourism",
+    "Postpartum recovery",
+    "Newborn care"
+  ],
+  "processTitle": "How we work",
+  "process": [
+    {
+      "title": "Brief",
+      "text": "We discuss your services, target patients, and goals."
+    },
+    {
+      "title": "Keyword & content plan",
+      "text": "I research search intent and competitors, then share a clear content outline."
+    },
+    {
+      "title": "Draft",
+      "text": "I write evidence-based, patient-friendly content supported by reliable medical sources."
+    },
+    {
+      "title": "Revision",
+      "text": "You review the draft and I make revisions to match your brand and needs. Typical turnaround: 3–5 business days per article."
+    }
+  ]
+}

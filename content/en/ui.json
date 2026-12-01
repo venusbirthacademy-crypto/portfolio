@@ -1,0 +1,43 @@
+{
+  "htmlLang": "en",
+  "ogLocale": "en_US",
+  "nav": [
+    {
+      "id": "about",
+      "label": "About"
+    },
+    {
+      "id": "services",
+      "label": "Services"
+    },
+    {
+      "id": "work",
+      "label": "Writing"
+    },
+    {
+      "id": "experience",
+      "label": "Experience"
+    },
+    {
+      "id": "contact",
+      "label": "Contact"
+    }
+  ],
+  "skip": "Skip to content",
+  "menuToggle": "Open or close the menu",
+  "mainNav": "Main menu",
+  "mobileNav": "Mobile menu",
+  "headerCta": "Email",
+  "badgesAria": "Certifications and credentials",
+  "backToTop": "Back to top ↑",
+  "switchAria": "Language",
+  "otherCode": "TR",
+  "otherName": "Türkçe",
+  "currentCode": "EN",
+  "knowsExtra": [
+    "SEO",
+    "E-E-A-T",
+    "Medical content writing",
+    "Keyword research"
+  ]
+}

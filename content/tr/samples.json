@@ -1,0 +1,52 @@
+{
+  "eyebrow": "Örnek çalışmalar",
+  "title": "Seçilmiş yazı projeleri",
+  "intro": "50'den fazla İngilizce tıbbi SEO makalesi yazdım. Aşağıdaki örneklerin tamamı İngilizcedir ve Google Dokümanlar'da açılır.",
+  "linkLabel": "Makalenin tamamını oku",
+  "items": [
+    {
+      "title": "Hair Transplant Recovery Timeline: Day-by-Day, Week-by-Week and Month-by-Month Guide",
+      "type": "Tıbbi SEO blog · Evergreen eğitici içerik",
+      "text": "Saç ekimi sonrası iyileşme sürecini gün gün, hafta hafta ve ay ay anlatan rehber.",
+      "url": "https://docs.google.com/document/d/14tvmP2VLyhd29PpYTvPlrNymxax5puIuHxNjpfbN_40/edit?usp=sharing"
+    },
+    {
+      "title": "Afro Beard Transplant: Who It Suits, How It Works & Cost",
+      "type": "Sağlık turizmi SEO",
+      "text": "Afro sakal ekiminin kimlere uygun olduğunu, nasıl uygulandığını ve maliyetini ele alan makale.",
+      "url": "https://docs.google.com/document/d/1yrLpeobEmycRgW8EILSuHJVV9jC3U2V_BcxXE1zfmAg/edit?usp=sharing"
+    },
+    {
+      "title": "How Much Is a Hairline Transplant? Cost, Grafts & Price Factors",
+      "type": "Ticari niyetli SEO makalesi",
+      "text": "Saç çizgisi ekimi maliyetini; greft sayısı ve fiyatı etkileyen faktörler üzerinden anlatan makale.",
+      "url": "https://docs.google.com/document/d/1uWhTbV7ut6Oi5HqIFnDhf3VEwxBSREkLrNGHoQlHsw8/edit?usp=sharing"
+    },
+    {
+      "title": "Turkey Visa Requirements for Hair Transplant in Turkey",
+      "type": "Sağlık turizmi rehberi",
+      "text": "Türkiye'de saç ekimi için seyahat edecek hastalara vize ve giriş belgeleri konusunda yol gösteren rehber.",
+      "url": "https://docs.google.com/document/d/1-T1pO8FJbdUaiYMYnkZ1ZjbS9H0mOyMSEGDDSlUiJY4/edit?usp=sharing"
+    },
+    {
+      "title": "Did Joel McHale Get a Hair Transplant?",
+      "type": "Ünlü vaka analizi",
+      "text": "Kamuya açık beyanlara dayanan, kaynaklı ve tablolu bir ünlü saç ekimi vaka analizi.",
+      "url": "https://docs.google.com/document/d/1hacB1F1OcY8WF_MS5hRPeNvGkzSgorG3SvIqQkPhCoU/edit?usp=sharing"
+    }
+  ],
+  "topicsTitle": "50+ makalede ele aldığım konulardan bazıları",
+  "topics": [
+    "Saç ekimi iyileşme süreci",
+    "FUE ve DHI",
+    "Afro saç ekimi",
+    "Saç çizgisi tasarımı",
+    "Donör bölge",
+    "Saç fiberleri",
+    "PRP",
+    "Sakal ekimi",
+    "Sağlık turizmi",
+    "Vize rehberleri",
+    "Ünlü saç ekimleri"
+  ]
+}

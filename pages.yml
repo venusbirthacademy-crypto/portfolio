@@ -1,0 +1,425 @@
+# Pages CMS ayarı: admin panelinde hangi dosyaların hangi alanlarla düzenleneceğini tanımlar.
+# Panelde yaptığınız her kayıt GitHub'a işlenir ve Cloudflare siteyi otomatik yeniler (1-2 dk).
+
+media:
+  input: assets
+  output: /assets
+
+# Dil sırası: önce ORTAK, sonra EN (İngilizce ana sayfa), sonra TR (Türkçe /tr/ sayfası).
+content:
+  - name: common
+    label: "ORTAK · Ad, e-posta, LinkedIn, fotoğraf, site adresi (iki dil için geçerli)"
+    type: file
+    path: content/common.json
+    format: json
+    fields:
+      - { name: name, label: Ad Soyad, type: string }
+      - { name: credentials, label: Unvan eki (örn. MSc), type: string }
+      - { name: email, label: E-posta adresi, type: string }
+      - { name: linkedin, label: "LinkedIn adresi (https ile başlamalı)", type: string }
+      - { name: photo, label: Fotoğraf, type: image }
+      - { name: siteUrl, label: "Site adresi (yayına aldıktan sonra yazın, örn. https://seda-seo.pages.dev)", type: string }
+
+  - name: en-site
+    label: "EN · Genel ayarlar"
+    type: file
+    path: content/en/site.json
+    format: json
+    fields:
+      - { name: role, label: Meslek unvanı, type: string }
+      - { name: metaTitle, label: Google başlığı (sekme ve arama sonucu başlığı), type: string }
+      - { name: metaDescription, label: Google açıklaması (yaklaşık 150-160 karakter), type: text }
+      - { name: availability, label: Müsaitlik cümlesi, type: string }
+
+  - name: en-hero
+    label: "EN · Açılış bölümü"
+    type: file
+    path: content/en/hero.json
+    format: json
+    fields:
+      - { name: eyebrow, label: Küçük üst yazı, type: string }
+      - { name: headlineBefore, label: Başlık (vurgudan önce), type: string }
+      - { name: headlineAccent, label: Başlık (renkli, italik vurgu), type: string }
+      - { name: headlineAfter, label: Başlık (vurgudan sonra), type: string }
+      - { name: lead, label: Alt metin, type: text }
+      - { name: primaryCta, label: Ana düğme yazısı (e-posta açar), type: string }
+      - { name: secondaryCta, label: İkinci düğme yazısı, type: string }
+      - { name: badges, label: Rozetler, type: string, list: true }
+      - { name: photoAlt, label: Fotoğraf açıklaması (erişilebilirlik), type: string }
+      - { name: stamp, label: Dönen mühür yazısı, type: string }
+      - name: stats
+        label: Rakam kutuları
+        type: object
+        list: true
+        fields:
+          - { name: value, label: Değer, type: string }
+          - { name: label, label: Açıklama, type: string }
+
+
+  - name: en-about
+    label: "EN · Ben kimim"
+    type: file
+    path: content/en/about.json
+    format: json
+    fields:
+      - { name: eyebrow, label: Küçük üst yazı, type: string }
+      - { name: title, label: Bölüm başlığı, type: string }
+      - { name: paragraphs, label: Paragraflar, type: text, list: true }
+      - { name: quote, label: Vurgulu söz, type: text }
+      - { name: whyTitle, label: '"Neden ben" başlığı', type: string }
+      - { name: why, label: '"Neden ben" maddeleri', type: string, list: true }
+      - { name: academicTitle, label: Akademik kutu başlığı, type: string }
+      - { name: academicText, label: Akademik kutu metni, type: text }
+      - { name: academicWhy, label: Akademik kutu vurgu cümlesi, type: text }
+
+
+  - name: en-services
+    label: "EN · Hizmetler ve çalışma süreci"
+    type: file
+    path: content/en/services.json
+    format: json
+    fields:
+      - { name: eyebrow, label: Küçük üst yazı, type: string }
+      - { name: title, label: Bölüm başlığı, type: string }
+      - { name: intro, label: Giriş cümlesi, type: text }
+      - name: items
+        label: Hizmet kartları
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Hizmet adı, type: string }
+          - { name: text, label: Açıklama, type: text }
+          - { name: points, label: Küçük etiketler (isteğe bağlı), type: string, list: true }
+      - { name: topicsTitle, label: Konular başlığı, type: string }
+      - { name: topics, label: Çalıştığım konular, type: string, list: true }
+      - { name: processTitle, label: Süreç başlığı, type: string }
+      - name: process
+        label: Süreç adımları
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Adım adı, type: string }
+          - { name: text, label: Açıklama, type: text }
+
+
+  - name: en-samples
+    label: "EN · Örnek çalışmalar"
+    type: file
+    path: content/en/samples.json
+    format: json
+    fields:
+      - { name: eyebrow, label: Küçük üst yazı, type: string }
+      - { name: title, label: Bölüm başlığı, type: string }
+      - { name: intro, label: Giriş cümlesi, type: text }
+      - { name: linkLabel, label: Bağlantı yazısı, type: string }
+      - name: items
+        label: Makaleler
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Makale başlığı (İngilizce), type: string }
+          - { name: type, label: Tür, type: string }
+          - { name: text, label: Kısa Türkçe açıklama, type: text }
+          - { name: url, label: "Makale bağlantısı (https ile başlamalı)", type: string }
+      - { name: topicsTitle, label: Konular başlığı, type: string }
+      - { name: topics, label: Makale konuları, type: string, list: true }
+
+
+  - name: en-career
+    label: "EN · Deneyim, eğitim, yayınlar, sertifikalar"
+    type: file
+    path: content/en/career.json
+    format: json
+    fields:
+      - { name: eyebrow, label: Küçük üst yazı, type: string }
+      - { name: title, label: Bölüm başlığı, type: string }
+      - { name: experienceTitle, label: Mesleki deneyim başlığı, type: string }
+      - name: experience
+        label: Mesleki deneyim
+        type: object
+        list: true
+        fields:
+          - { name: role, label: Pozisyon, type: string }
+          - { name: org, label: Kurum, type: string }
+          - { name: period, label: Dönem, type: string }
+          - { name: bullets, label: Maddeler, type: text, list: true }
+          - name: links
+            label: Bağlantılar (isteğe bağlı)
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Yazı, type: string }
+              - { name: url, label: "Adres (https ile başlamalı)", type: string }
+      - { name: clinicalTitle, label: Klinik ve akademik başlığı, type: string }
+      - name: clinical
+        label: Klinik ve akademik deneyim
+        type: object
+        list: true
+        fields:
+          - { name: role, label: Pozisyon, type: string }
+          - { name: org, label: Kurum, type: string }
+          - { name: period, label: Dönem, type: string }
+          - { name: bullets, label: Maddeler, type: text, list: true }
+      - { name: educationTitle, label: Eğitim başlığı, type: string }
+      - name: education
+        label: Eğitim
+        type: object
+        list: true
+        fields:
+          - { name: degree, label: Derece, type: string }
+          - { name: school, label: Okul, type: string }
+          - { name: period, label: Dönem, type: string }
+          - { name: note, label: Not (boş bırakılabilir), type: string }
+      - { name: publicationsTitle, label: Yayınlar başlığı, type: string }
+      - name: publications
+        label: Akademik yayınlar
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Yayın başlığı, type: text }
+          - { name: venue, label: Dergi bilgisi, type: string }
+          - { name: year, label: Yıl, type: string }
+          - { name: authors, label: Yazarlar, type: string }
+      - { name: certificationsTitle, label: Sertifikalar başlığı, type: string }
+      - name: certifications
+        label: Sertifikalar
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Sertifika adı, type: string }
+          - { name: issuer, label: Veren kurum, type: string }
+          - { name: validity, label: Geçerlilik, type: string }
+      - { name: trainings, label: Diğer eğitimler, type: string, list: true }
+
+
+  - name: en-contact
+    label: "EN · İletişim bölümü"
+    type: file
+    path: content/en/contact.json
+    format: json
+    fields:
+      - { name: eyebrow, label: Küçük üst yazı, type: string }
+      - { name: title, label: Büyük başlık, type: string }
+      - { name: text, label: Açıklama metni, type: text }
+      - { name: pricing, label: Fiyatlandırma notu, type: text }
+      - { name: emailLabel, label: E-posta düğme yazısı, type: string }
+      - { name: linkedinLabel, label: LinkedIn düğme yazısı, type: string }
+
+  - name: en-ui
+    label: "EN · Menü ve düğme yazıları"
+    type: file
+    path: content/en/ui.json
+    format: json
+    fields:
+      - name: nav
+        label: Menü bağlantıları (kimlik alanını değiştirmeyin)
+        type: object
+        list: true
+        fields:
+          - { name: id, label: Kimlik (about, services, work, experience, contact), type: string }
+          - { name: label, label: Menüde görünen yazı, type: string }
+      - { name: headerCta, label: Üst bardaki e-posta düğmesi, type: string }
+      - { name: backToTop, label: Sayfa sonu "başa dön" yazısı, type: string }
+      - { name: skip, label: Erişilebilirlik "içeriğe geç" yazısı, type: string }
+
+  - name: tr-site
+    label: "TR · Genel ayarlar"
+    type: file
+    path: content/tr/site.json
+    format: json
+    fields:
+      - { name: role, label: Meslek unvanı, type: string }
+      - { name: metaTitle, label: Google başlığı (sekme ve arama sonucu başlığı), type: string }
+      - { name: metaDescription, label: Google açıklaması (yaklaşık 150-160 karakter), type: text }
+      - { name: availability, label: Müsaitlik cümlesi, type: string }
+
+  - name: tr-hero
+    label: "TR · Açılış bölümü"
+    type: file
+    path: content/tr/hero.json
+    format: json
+    fields:
+      - { name: eyebrow, label: Küçük üst yazı, type: string }
+      - { name: headlineBefore, label: Başlık (vurgudan önce), type: string }
+      - { name: headlineAccent, label: Başlık (renkli, italik vurgu), type: string }
+      - { name: headlineAfter, label: Başlık (vurgudan sonra), type: string }
+      - { name: lead, label: Alt metin, type: text }
+      - { name: primaryCta, label: Ana düğme yazısı (e-posta açar), type: string }
+      - { name: secondaryCta, label: İkinci düğme yazısı, type: string }
+      - { name: badges, label: Rozetler, type: string, list: true }
+      - { name: photoAlt, label: Fotoğraf açıklaması (erişilebilirlik), type: string }
+      - { name: stamp, label: Dönen mühür yazısı, type: string }
+      - name: stats
+        label: Rakam kutuları
+        type: object
+        list: true
+        fields:
+          - { name: value, label: Değer, type: string }
+          - { name: label, label: Açıklama, type: string }
+
+
+  - name: tr-about
+    label: "TR · Ben kimim"
+    type: file
+    path: content/tr/about.json
+    format: json
+    fields:
+      - { name: eyebrow, label: Küçük üst yazı, type: string }
+      - { name: title, label: Bölüm başlığı, type: string }
+      - { name: paragraphs, label: Paragraflar, type: text, list: true }
+      - { name: quote, label: Vurgulu söz, type: text }
+      - { name: whyTitle, label: '"Neden ben" başlığı', type: string }
+      - { name: why, label: '"Neden ben" maddeleri', type: string, list: true }
+      - { name: academicTitle, label: Akademik kutu başlığı, type: string }
+      - { name: academicText, label: Akademik kutu metni, type: text }
+      - { name: academicWhy, label: Akademik kutu vurgu cümlesi, type: text }
+
+
+  - name: tr-services
+    label: "TR · Hizmetler ve çalışma süreci"
+    type: file
+    path: content/tr/services.json
+    format: json
+    fields:
+      - { name: eyebrow, label: Küçük üst yazı, type: string }
+      - { name: title, label: Bölüm başlığı, type: string }
+      - { name: intro, label: Giriş cümlesi, type: text }
+      - name: items
+        label: Hizmet kartları
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Hizmet adı, type: string }
+          - { name: text, label: Açıklama, type: text }
+          - { name: points, label: Küçük etiketler (isteğe bağlı), type: string, list: true }
+      - { name: topicsTitle, label: Konular başlığı, type: string }
+      - { name: topics, label: Çalıştığım konular, type: string, list: true }
+      - { name: processTitle, label: Süreç başlığı, type: string }
+      - name: process
+        label: Süreç adımları
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Adım adı, type: string }
+          - { name: text, label: Açıklama, type: text }
+
+
+  - name: tr-samples
+    label: "TR · Örnek çalışmalar"
+    type: file
+    path: content/tr/samples.json
+    format: json
+    fields:
+      - { name: eyebrow, label: Küçük üst yazı, type: string }
+      - { name: title, label: Bölüm başlığı, type: string }
+      - { name: intro, label: Giriş cümlesi, type: text }
+      - { name: linkLabel, label: Bağlantı yazısı, type: string }
+      - name: items
+        label: Makaleler
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Makale başlığı (İngilizce), type: string }
+          - { name: type, label: Tür, type: string }
+          - { name: text, label: Kısa Türkçe açıklama, type: text }
+          - { name: url, label: "Makale bağlantısı (https ile başlamalı)", type: string }
+      - { name: topicsTitle, label: Konular başlığı, type: string }
+      - { name: topics, label: Makale konuları, type: string, list: true }
+
+
+  - name: tr-career
+    label: "TR · Deneyim, eğitim, yayınlar, sertifikalar"
+    type: file
+    path: content/tr/career.json
+    format: json
+    fields:
+      - { name: eyebrow, label: Küçük üst yazı, type: string }
+      - { name: title, label: Bölüm başlığı, type: string }
+      - { name: experienceTitle, label: Mesleki deneyim başlığı, type: string }
+      - name: experience
+        label: Mesleki deneyim
+        type: object
+        list: true
+        fields:
+          - { name: role, label: Pozisyon, type: string }
+          - { name: org, label: Kurum, type: string }
+          - { name: period, label: Dönem, type: string }
+          - { name: bullets, label: Maddeler, type: text, list: true }
+          - name: links
+            label: Bağlantılar (isteğe bağlı)
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Yazı, type: string }
+              - { name: url, label: "Adres (https ile başlamalı)", type: string }
+      - { name: clinicalTitle, label: Klinik ve akademik başlığı, type: string }
+      - name: clinical
+        label: Klinik ve akademik deneyim
+        type: object
+        list: true
+        fields:
+          - { name: role, label: Pozisyon, type: string }
+          - { name: org, label: Kurum, type: string }
+          - { name: period, label: Dönem, type: string }
+          - { name: bullets, label: Maddeler, type: text, list: true }
+      - { name: educationTitle, label: Eğitim başlığı, type: string }
+      - name: education
+        label: Eğitim
+        type: object
+        list: true
+        fields:
+          - { name: degree, label: Derece, type: string }
+          - { name: school, label: Okul, type: string }
+          - { name: period, label: Dönem, type: string }
+          - { name: note, label: Not (boş bırakılabilir), type: string }
+      - { name: publicationsTitle, label: Yayınlar başlığı, type: string }
+      - name: publications
+        label: Akademik yayınlar
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Yayın başlığı, type: text }
+          - { name: venue, label: Dergi bilgisi, type: string }
+          - { name: year, label: Yıl, type: string }
+          - { name: authors, label: Yazarlar, type: string }
+      - { name: certificationsTitle, label: Sertifikalar başlığı, type: string }
+      - name: certifications
+        label: Sertifikalar
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Sertifika adı, type: string }
+          - { name: issuer, label: Veren kurum, type: string }
+          - { name: validity, label: Geçerlilik, type: string }
+      - { name: trainings, label: Diğer eğitimler, type: string, list: true }
+
+
+  - name: tr-contact
+    label: "TR · İletişim bölümü"
+    type: file
+    path: content/tr/contact.json
+    format: json
+    fields:
+      - { name: eyebrow, label: Küçük üst yazı, type: string }
+      - { name: title, label: Büyük başlık, type: string }
+      - { name: text, label: Açıklama metni, type: text }
+      - { name: pricing, label: Fiyatlandırma notu, type: text }
+      - { name: emailLabel, label: E-posta düğme yazısı, type: string }
+      - { name: linkedinLabel, label: LinkedIn düğme yazısı, type: string }
+
+  - name: tr-ui
+    label: "TR · Menü ve düğme yazıları"
+    type: file
+    path: content/tr/ui.json
+    format: json
+    fields:
+      - name: nav
+        label: Menü bağlantıları (kimlik alanını değiştirmeyin)
+        type: object
+        list: true
+        fields:
+          - { name: id, label: Kimlik (about, services, work, experience, contact), type: string }
+          - { name: label, label: Menüde görünen yazı, type: string }
+      - { name: headerCta, label: Üst bardaki e-posta düğmesi, type: string }
+      - { name: backToTop, label: Sayfa sonu "başa dön" yazısı, type: string }
+      - { name: skip, label: Erişilebilirlik "içeriğe geç" yazısı, type: string }

@@ -1,0 +1,43 @@
+{
+  "htmlLang": "tr",
+  "ogLocale": "tr_TR",
+  "nav": [
+    {
+      "id": "about",
+      "label": "Ben Kimim"
+    },
+    {
+      "id": "services",
+      "label": "Hizmetler"
+    },
+    {
+      "id": "work",
+      "label": "Çalışmalar"
+    },
+    {
+      "id": "experience",
+      "label": "Deneyim"
+    },
+    {
+      "id": "contact",
+      "label": "İletişim"
+    }
+  ],
+  "skip": "İçeriğe geç",
+  "menuToggle": "Menüyü aç veya kapat",
+  "mainNav": "Ana menü",
+  "mobileNav": "Mobil menü",
+  "headerCta": "Yazın",
+  "badgesAria": "Sertifikalar ve unvanlar",
+  "backToTop": "Başa dön ↑",
+  "switchAria": "Dil seçimi",
+  "otherCode": "EN",
+  "otherName": "English",
+  "currentCode": "TR",
+  "knowsExtra": [
+    "SEO",
+    "E-E-A-T",
+    "Tıbbi içerik yazımı",
+    "Anahtar kelime araştırması"
+  ]
+}

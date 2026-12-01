@@ -1,0 +1,138 @@
+{
+  "eyebrow": "Experience",
+  "title": "From the clinic to content strategy",
+  "experienceTitle": "Professional experience",
+  "experience": [
+    {
+      "role": "Medical SEO Strategist & Healthcare Content Writer",
+      "org": "Freelance",
+      "period": "Present",
+      "bullets": [
+        "Develop and execute English-language SEO content strategies for healthcare clinics, medical aesthetics centers, and medical tourism agencies.",
+        "Structure content architectures, including deep keyword research, internal link planning, and visual formatting briefs.",
+        "Produce long-form pillar articles and landing page copy optimized for both search engines and patient readability.",
+        "Every article is verified against peer-reviewed sources and aligned with YMYL / E-E-A-T standards.",
+        "Wrote 50+ English medical SEO articles for clinics and medical tourism agencies across hair transplant, plastic surgery, and medical tourism topics."
+      ],
+      "links": []
+    },
+    {
+      "role": "Founder & Digital Content Creator",
+      "org": "Maternity Digital Products (Etsy & e-commerce)",
+      "period": "2025 – Present",
+      "bullets": [
+        "Manage a digital storefront targeting the US market with evidence-based printable tools and guides for pregnancy, newborn care, and postpartum recovery.",
+        "Drive organic international traffic to product listings with targeted SEO strategies and optimized Pinterest campaigns.",
+        "Developing the SEO architecture and brand expansion for the standalone platform Venus Birth Academy."
+      ],
+      "links": [
+        {
+          "label": "Etsy shop",
+          "url": "https://www.etsy.com/shop/VENUSBIRTHACADEMY"
+        },
+        {
+          "label": "Venus Birth Academy",
+          "url": "https://venusbirthacademy.com"
+        }
+      ]
+    }
+  ],
+  "clinicalTitle": "Clinical & academic experience",
+  "clinical": [
+    {
+      "role": "Midwife (Obstetrics & Gynecology Unit)",
+      "org": "Antalya Memorial Hospital",
+      "period": "July 2024 – July 2025",
+      "bullets": [
+        "Provided evidence-based care, patient education, and clinical support in high-stakes healthcare environments."
+      ],
+      "links": []
+    },
+    {
+      "role": "Midwife (Obstetrics & Gynecology Unit)",
+      "org": "Medical Park Antalya Hospital",
+      "period": "April 2022 – June 2024",
+      "bullets": [
+        "Provided evidence-based care, patient education, and clinical support."
+      ],
+      "links": []
+    },
+    {
+      "role": "Lecturer",
+      "org": "Near East University",
+      "period": "September 2019 – June 2024",
+      "bullets": [
+        "Delivered theoretical and clinical skills education, supervised student placements, and contributed to scientific healthcare research."
+      ],
+      "links": []
+    }
+  ],
+  "educationTitle": "Education",
+  "education": [
+    {
+      "degree": "MSc in Midwifery",
+      "school": "Near East University, Institute of Health Sciences",
+      "period": "2019 – 2022",
+      "note": ""
+    },
+    {
+      "degree": "BSc in Midwifery",
+      "school": "Near East University, Faculty of Health Sciences",
+      "period": "2015 – 2019",
+      "note": "High Honors (GPA: 3.64)"
+    }
+  ],
+  "publicationsTitle": "Academic publications",
+  "publications": [
+    {
+      "title": "Determining the effect of inhalation and lavender essential oil massage therapy on the severity of perceived labor pain in primiparous women: A randomized controlled trial",
+      "venue": "EXPLORE, Vol. 19, Issue 1, Jan–Feb 2023, pp. 107–114",
+      "year": "2023",
+      "authors": "Seda Karatopuk, Filiz Yarıcı"
+    },
+    {
+      "title": "The Effects of Cultural Changes on Pregnancy, Birth and Postpartum Periods",
+      "venue": "KTO Karatay University Journal of Health Sciences, Vol. 2, Issue 3 (review)",
+      "year": "2021",
+      "authors": "Filiz Yarıcı, Seda Karatopuk"
+    }
+  ],
+  "certificationsTitle": "Certifications & training",
+  "certifications": [
+    {
+      "name": "Google Analytics Certification",
+      "issuer": "Skillshop (Google)",
+      "validity": "Nov 6, 2026 – Nov 6, 2027"
+    },
+    {
+      "name": "Content Marketing Certified",
+      "issuer": "HubSpot Academy",
+      "validity": "Nov 3, 2026 – Dec 2, 2028"
+    },
+    {
+      "name": "Technical SEO and AI Search Essentials",
+      "issuer": "Semrush Academy",
+      "validity": "Valid until Nov 2027"
+    },
+    {
+      "name": "On-Page SEO and AI Search Essentials",
+      "issuer": "Semrush Academy",
+      "validity": "Valid until Nov 2027"
+    },
+    {
+      "name": "Keyword Research Essentials",
+      "issuer": "Semrush Academy",
+      "validity": "Valid until Nov 2027"
+    },
+    {
+      "name": "SEO Crash Course",
+      "issuer": "Semrush Academy",
+      "validity": "Valid until Nov 2027"
+    }
+  ],
+  "trainings": [
+    "Breastfeeding Counseling Training (Ministry of Health, 2025)",
+    "Childbirth Preparation Educator",
+    "Forensic Midwifery Training"
+  ]
+}

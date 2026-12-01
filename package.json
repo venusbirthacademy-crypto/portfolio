@@ -1,0 +1,13 @@
+{
+  "name": "seda-karatopuk-portfolyo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Seda Karatopuk Tıbbi SEO portfolyo sitesi (bağımlılıksız statik site)",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
