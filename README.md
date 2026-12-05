@@ -9,3 +9,4 @@ Bağımlılıksız, iki dilli statik site.
 - Güvenlik başlıkları: `src/_headers`
 
 Panelden girilen tüm metinler HTML'e kaçışlanarak yazılır; yalnızca `https://` bağlantıları ve `/assets/` altındaki görseller kabul edilir.
+
