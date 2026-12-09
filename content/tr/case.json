@@ -1,0 +1,24 @@
+{
+  "navLabel": "Vaka çalışması",
+  "eyebrow": "Vaka çalışması",
+  "title": "Ezgin Klima: sıfırdan kurulan yerel bir işletme sitesi",
+  "intro": "Bir web sitesini ve yerel SEO çalışmasını ilk sayfadan itibaren nasıl planladığımı gösteren yakın tarihli bir proje. Site Türkçe ve Antalya'daki bir klima işletmesine ait.",
+  "type": "Web sitesi · Yerel SEO · Instagram",
+  "projectTitle": "Proje",
+  "project": "Ezgin Klima, Antalya Kepez merkezli bir klima ve iklimlendirme işletmesi. Siteyi sıfırdan, planlamadan yayına kadar ben hazırladım: yapı, metinler, teknik kurulum, alan adı ve yerel SEO hazırlığı. İşletmenin Instagram profilini de kurup düzenledim. Sitedeki her şey benim tarafımdan yazıldı ve düzenlendi.",
+  "linkLabel": "ezginklima.com.tr'yi ziyaret et",
+  "url": "https://ezginklima.com.tr",
+  "doneTitle": "Neler yaptım",
+  "done": [
+    "Site yapısını planladım: ana sayfa, her hizmet için ayrı sayfa, proje sayfaları, blog yazıları ve gizlilik sayfası",
+    "İçerikleri yerel aramayı düşünerek Türkçe yazdım, Kepez ve Antalya odaklı kurguladım",
+    "Yerel SEO temellerini hazırladım: aramaya uygun sayfa başlıkları ve açıklamaları, canonical bağlantılar ve sosyal paylaşım bilgileri",
+    "Siteyi GitHub deposundan Cloudflare Pages ile kendi .com.tr alan adında yayına aldım",
+    "Google İşletme Profili'ni kurdum ve siteyi Google Search Console'a ekledim",
+    "İşletmenin Instagram profilini kurup düzenledim"
+  ],
+  "outcomeTitle": "",
+  "outcome": [],
+  "approachTitle": "Aynı temeller klinikler için de geçerli",
+  "approach": "Klinikler ve küçük sağlık işletmeleri de aynı temellere ihtiyaç duyar: net bir sayfa yapısı, yerel arama kurulumu ve insanların gerçekten aradığı konulara uyan içerik."
+}

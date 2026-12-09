@@ -125,6 +125,28 @@ content:
       - { name: topics, label: Makale konuları, type: string, list: true }
 
 
+  - name: en-case
+    label: "EN · Vaka çalışması (Ezgin Klima)"
+    type: file
+    path: content/en/case.json
+    format: json
+    fields:
+      - { name: navLabel, label: Menüde görünen yazı, type: string }
+      - { name: eyebrow, label: Küçük üst yazı, type: string }
+      - { name: title, label: Bölüm başlığı, type: string }
+      - { name: intro, label: Giriş cümlesi, type: text }
+      - { name: type, label: Tür etiketi, type: string }
+      - { name: projectTitle, label: Proje başlığı, type: string }
+      - { name: project, label: Proje açıklaması, type: text }
+      - { name: linkLabel, label: Site bağlantısı yazısı, type: string }
+      - { name: url, label: "Site adresi (https ile başlamalı)", type: string }
+      - { name: doneTitle, label: '"Neler yaptım" başlığı', type: string }
+      - { name: done, label: Yaptığım işler, type: text, list: true }
+      - { name: outcomeTitle, label: "Sonuçlar başlığı (yalnızca gerçek sonuç varsa doldurun)", type: string }
+      - { name: outcome, label: "Sonuçlar (boş bırakılırsa bölüm gösterilmez)", type: text, list: true }
+      - { name: approachTitle, label: Kliniklere bağlantı başlığı, type: string }
+      - { name: approach, label: Kliniklere bağlantı metni, type: text }
+
   - name: en-career
     label: "EN · Deneyim, eğitim, yayınlar, sertifikalar"
     type: file
@@ -326,6 +348,28 @@ content:
       - { name: topicsTitle, label: Konular başlığı, type: string }
       - { name: topics, label: Makale konuları, type: string, list: true }
 
+
+  - name: tr-case
+    label: "TR · Vaka çalışması (Ezgin Klima)"
+    type: file
+    path: content/tr/case.json
+    format: json
+    fields:
+      - { name: navLabel, label: Menüde görünen yazı, type: string }
+      - { name: eyebrow, label: Küçük üst yazı, type: string }
+      - { name: title, label: Bölüm başlığı, type: string }
+      - { name: intro, label: Giriş cümlesi, type: text }
+      - { name: type, label: Tür etiketi, type: string }
+      - { name: projectTitle, label: Proje başlığı, type: string }
+      - { name: project, label: Proje açıklaması, type: text }
+      - { name: linkLabel, label: Site bağlantısı yazısı, type: string }
+      - { name: url, label: "Site adresi (https ile başlamalı)", type: string }
+      - { name: doneTitle, label: '"Neler yaptım" başlığı', type: string }
+      - { name: done, label: Yaptığım işler, type: text, list: true }
+      - { name: outcomeTitle, label: "Sonuçlar başlığı (yalnızca gerçek sonuç varsa doldurun)", type: string }
+      - { name: outcome, label: "Sonuçlar (boş bırakılırsa bölüm gösterilmez)", type: text, list: true }
+      - { name: approachTitle, label: Kliniklere bağlantı başlığı, type: string }
+      - { name: approach, label: Kliniklere bağlantı metni, type: text }
 
   - name: tr-career
     label: "TR · Deneyim, eğitim, yayınlar, sertifikalar"

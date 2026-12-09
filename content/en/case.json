@@ -1,0 +1,24 @@
+{
+  "navLabel": "Case study",
+  "eyebrow": "Case study",
+  "title": "Ezgin Klima: a local business website built from scratch",
+  "intro": "A recent project that shows how I plan a website and its local SEO from the first page. The site is in Turkish and serves an air-conditioning business in Antalya.",
+  "type": "Website · Local SEO · Instagram",
+  "projectTitle": "The project",
+  "project": "Ezgin Klima is an air-conditioning and climate-control business based in Kepez, Antalya. I started from scratch and took the website from planning to launch: structure, copy, technical setup, domain and local SEO preparation. I also set up and edited its Instagram profile. Everything on the site was written and edited by me.",
+  "linkLabel": "Visit ezginklima.com.tr",
+  "url": "https://ezginklima.com.tr",
+  "doneTitle": "What I did",
+  "done": [
+    "Planned the site structure: a home page, a separate page for each service, project pages, blog articles and a privacy page",
+    "Wrote the content in Turkish with local search in mind, centred on Kepez and Antalya",
+    "Prepared the local SEO basics: search-focused page titles and descriptions, canonical URLs and social sharing metadata",
+    "Published the site from a GitHub repository on Cloudflare Pages, on its own .com.tr domain",
+    "Set up the Google Business Profile and added the site to Google Search Console",
+    "Set up and edited the business Instagram profile"
+  ],
+  "outcomeTitle": "",
+  "outcome": [],
+  "approachTitle": "The same foundations apply to clinics",
+  "approach": "Clinics and small healthcare practices need the same foundations: a clear page structure, a local search setup and content that matches what people actually search for."
+}
