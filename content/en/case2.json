@@ -1,0 +1,20 @@
+{
+  "heading": "Venus Birth Academy: my own birth education brand",
+  "type": "Own project · Website · Health education content",
+  "projectTitle": "The project",
+  "project": "Venus Birth Academy is my own midwife-led project for birth preparation education and parenting guides. I planned, wrote and built everything myself: the website, the education programme and its materials, and the digital guides.",
+  "linkLabel": "Visit venusbirthacademy.com",
+  "url": "https://venusbirthacademy.com",
+  "doneTitle": "What I did",
+  "done": [
+    "Planned the site structure and service pages for birth preparation education, online and in person, and for digital guides",
+    "Designed a six-lesson birth preparation programme, with slides and worksheets for each lesson",
+    "Based the educational content on open sources such as the Turkish Ministry of Health, WHO and ACOG",
+    "Wrote the site content in Turkish, in plain language for expecting parents",
+    "Published the site from a GitHub repository on Cloudflare Pages, with content managed in Pages CMS"
+  ],
+  "outcomeTitle": "",
+  "outcome": [],
+  "approachTitle": "Why it matters for clients",
+  "approach": "I combine midwifery knowledge with content and site building. That means health content that is written in plain language, backed by reliable sources and set up properly for search."
+}

@@ -1,8 +1,8 @@
 {
-  "navLabel": "Case study",
-  "eyebrow": "Case study",
-  "title": "Ezgin Klima: a local business website built from scratch",
-  "intro": "A recent project that shows how I plan a website and its local SEO from the first page. The site is in Turkish and serves an air-conditioning business in Antalya.",
+  "navLabel": "Case studies",
+  "eyebrow": "Case studies",
+  "title": "Two projects built from scratch",
+  "intro": "Two projects that show how I plan a website, its content and its search setup from the first page.",
   "type": "Website · Local SEO · Instagram",
   "projectTitle": "The project",
   "project": "Ezgin Klima is an air-conditioning and climate-control business based in Kepez, Antalya. I started from scratch and took the website from planning to launch: structure, copy, technical setup, domain and local SEO preparation. I also set up and edited its Instagram profile. Everything on the site was written and edited by me.",
@@ -20,5 +20,6 @@
   "outcomeTitle": "",
   "outcome": [],
   "approachTitle": "The same foundations apply to clinics",
-  "approach": "Clinics and small healthcare practices need the same foundations: a clear page structure, a local search setup and content that matches what people actually search for."
+  "approach": "Clinics and small healthcare practices need the same foundations: a clear page structure, a local search setup and content that matches what people actually search for.",
+  "heading": "Ezgin Klima: a local business website built from scratch"
 }

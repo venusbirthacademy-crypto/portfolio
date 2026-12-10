@@ -1,0 +1,20 @@
+{
+  "heading": "Venus Birth Academy: kendi doğum eğitimi markam",
+  "type": "Kendi projem · Web sitesi · Sağlık eğitimi içeriği",
+  "projectTitle": "Proje",
+  "project": "Venus Birth Academy, doğuma hazırlık eğitimi ve ebeveynlik rehberleri için kurduğum, ebe liderliğindeki kendi projem. Web sitesi, eğitim programı ve materyalleri ile dijital rehberler dahil her şeyi kendim planladım, yazdım ve hazırladım.",
+  "linkLabel": "venusbirthacademy.com'u ziyaret et",
+  "url": "https://venusbirthacademy.com",
+  "doneTitle": "Neler yaptım",
+  "done": [
+    "Doğuma hazırlık eğitimi (online ve yüz yüze) ve dijital rehberler için site yapısını ve hizmet sayfalarını planladım",
+    "Her ders için sunum ve çalışma sayfası içeren altı derslik bir doğuma hazırlık programı tasarladım",
+    "Eğitim içeriğini T.C. Sağlık Bakanlığı, WHO ve ACOG gibi açık kaynaklara dayandırdım",
+    "Site içeriğini hamile ve yeni ebeveynler için sade bir dille Türkçe yazdım",
+    "Siteyi GitHub deposundan Cloudflare Pages ile yayına aldım, içerikleri Pages CMS ile yönetiyorum"
+  ],
+  "outcomeTitle": "",
+  "outcome": [],
+  "approachTitle": "Müşteriler için anlamı",
+  "approach": "Ebelik bilgisini içerik üretimi ve site kurulumuyla birleştiriyorum. Yani sade bir dille yazılmış, güvenilir kaynaklara dayanan ve arama için doğru kurulmuş sağlık içerikleri."
+}
